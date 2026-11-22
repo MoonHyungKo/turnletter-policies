@@ -1,0 +1,89 @@
+---
+layout: default
+title: TurnLetter · Privacy Policy · 개인정보처리방침
+permalink: /privacy/
+---
+
+<a id="en"></a>
+
+# TurnLetter Privacy Policy
+
+[한국어로 읽기](#ko)
+
+Policy version of November 22, 2026. This policy covers both closed testing and public use of the Android app. TurnLetter helps families share the daily care of a pet with a chronic condition, including heart disease.
+
+MoonHyung Ko operates TurnLetter. For a privacy question or a deletion request, contact [unisolm726@gmail.com](mailto:unisolm726@gmail.com).
+
+## What we use and why
+
+- **Your account.** We use your email, display name and account ID to sign you in and identify your entries to your household. Neon Auth handles passwords, verification codes and sessions. Session information can include an IP address and the type of app or browser making the request. Your phone keeps its sign-in session in the operating system’s secure storage.
+- **Your household.** We store the household name, time zone, members, roles, invitations and join attempts to manage access and limit repeated code guesses. We store your reminder preferences and preferred weight unit.
+- **Your pets.** We store the pet name and species, optional birth date and profile notes, care schedules, quantities, dose details you enter, and dated care checks, weights, symptom values, sleeping breathing rates and notes. Families may enter a breathing-rate threshold their veterinarian provided for that pet. The phone counts your taps for 30 seconds or accepts a number you enter. Your household shares the resulting rate and time. The phone uses no camera or microphone for this feature. These support family checklists, refill reminders, trends and vet reports.
+- **Reports and support.** The phone creates the PDF. To count report use, the app can send Neon an event with the household, pet, requesting account, selected period and creation time. The event contains no copy of the PDF. If you contact us, we use your email and message to answer or verify your request.
+
+## Who can see it
+
+Current household members can see the shared pet records, who logged care and when. A person who leaves or is removed loses access to that household. The recipient of a PDF is the person or app you choose in your phone’s share menu. Your phone schedules reminders locally. Depending on your notification settings, a pet’s name or the name of a care task may appear on the lock screen.
+
+- **Accounts and family records.** When you sign up, sign in or sync records, the app sends the relevant account and household data described above over an encrypted connection to Neon, LLC in the eastern United States. Neon hosts the database, authenticates users and makes records available to the right household. Its authentication service uses your email address to deliver verification and password-reset messages. If we engage a separate email delivery provider, we will name it here and explain what it handles before sending it users’ addresses. The retention periods are set out below. If you prefer not to transfer your data, you can choose not to create an account or request deletion of an existing account. Signing in and sharing records require this transfer. [Neon privacy contact](mailto:privacy@databricks.com) · [Provider privacy notice](https://www.databricks.com/legal/privacynotice)
+- **App updates.** Versions using Shorebird send an installation identifier, app and release details, and update results or errors to deliver updates and monitor installation. Pet records and your TurnLetter account ID are excluded. [Shorebird update data](https://docs.shorebird.dev/system/what-shorebird-collects/)
+- **Policy pages and support.** GitHub Pages records visitors’ IP addresses to secure these pages. If you email support, Google’s Gmail handles your email address, message and our reply. We do not sell personal data or give it to advertisers. [GitHub Pages privacy information](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) · [Google’s privacy policy](https://policies.google.com/privacy?hl=en)
+
+## How long records last and what deletion changes
+
+Account details are kept while the account is active. Shared pet records are kept for the household until removed or until the household is deleted. After we verify your password in the app or confirm your identity through support, we delete the items listed below from the active database and remove your sign-in account and sessions.
+
+- **Removed.** Your sign-in account, profile, membership, invitations you issued and your join-attempt history are deleted. If you accepted someone else’s invitation, we remove your account ID from it. Its used status and time stay so the code cannot be used again. We also delete your journal notes, extra-dose entries and comments on your symptom entries, including in households you previously left.
+- **Kept for the remaining family.** Scheduled care and medication times, the time a caregiver recorded care as given or skipped, weights, symptom values and sleeping breathing rates stay in the pet’s history. This lets the next caregiver check the last recorded scheduled dose and show the vet how the pet has been doing. These entries no longer contain a link to your account. Care checks show “Former member”. Someone familiar with the schedule might still recognize who made an entry.
+- **Other household records.** Pet profiles, including the family’s optional breathing-rate threshold, schedules and the record that a report was created stay without a link to your account. Pet descriptions and care instructions are shared family writing. They stay with the household, including any names that family members typed into the text.
+- **If you owned the household,** the earliest remaining member becomes its owner. **If you were the last member,** the household and all its pet records are deleted from the active database.
+
+After a deletion, the database’s instant-restore history can contain the earlier state for up to **6 hours** under the current setting. PDFs already saved or sent remain with their recipients. We delete support correspondence when we have finished handling the request, except where retention is required by law. [Neon recovery history](https://neon.com/docs/postgres/backup-restore/history-window)
+
+## Your choices and privacy requests
+
+You can change your display name in **Family → Settings**. You or your legal representative can ask to see, correct or delete your personal information, or ask us to stop processing it. You can also ask us to remove a name from a shared description. Tell the operator which information you mean. We verify your identity and, where relevant, the representative’s authority before responding. Contact MoonHyung Ko at [unisolm726@gmail.com](mailto:unisolm726@gmail.com). [Request account deletion](../delete-account/)
+
+If we change how we handle personal information, we will post the changes and when they take effect on this page.
+
+<a id="ko"></a>
+
+## 턴레터 개인정보처리방침
+
+[Read in English](#en)
+
+2026년 11월 22일자 방침입니다. 안드로이드 비공개 테스트에 참여하는 보호자와 정식 출시 후 이용하는 보호자 모두에게 적용합니다.
+
+턴레터의 운영자는 MoonHyung Ko입니다. 개인정보 문의와 계정 삭제 요청은 [unisolm726@gmail.com](mailto:unisolm726@gmail.com)에서 받습니다.
+
+### 어떤 정보를 왜 쓰나요?
+
+- **계정.** 이메일, 표시 이름, 회원 번호로 로그인하고 가족에게 기록한 사람을 표시합니다. Neon Auth가 비밀번호, 인증 코드, 로그인 상태를 처리합니다. 로그인 정보에는 접속 IP 주소와 앱·브라우저 종류가 포함될 수 있습니다. 휴대폰은 로그인 상태를 기기의 보안 저장소에 보관합니다.
+- **가족.** 가족 이름과 시간대, 구성원·역할, 초대와 합류 시도를 보관해 접근 권한을 관리하고 반복적인 코드 추측을 제한합니다. 알림 설정과 체중 표시 단위도 저장합니다.
+- **반려동물.** 이름·종, 선택 입력한 생년월일·소개 메모, 돌봄 일정, 직접 입력한 약 수량·용량, 날짜별 돌봄 체크·체중·증상·수면 호흡수·메모를 보관합니다. 심장병 등 만성질환 반려동물을 함께 돌보는 가족은 수의사에게 받은 기준도 반려동물별로 입력할 수 있습니다. 30초 동안 누른 횟수로 계산하거나 직접 입력한 분당 호흡수와 시각을 가족이 공유합니다. 이 기능은 카메라나 마이크를 사용하지 않습니다. 가족이 마지막 기록을 확인하고 남은 약, 변화 추이, 병원용 리포트를 볼 때 사용합니다.
+- **리포트와 문의.** PDF는 휴대폰에서 만듭니다. 이용 횟수를 세기 위해 리포트를 만든 가족·반려동물·계정, 생성 시각, 선택한 기간을 Neon에 기록할 수 있습니다. 이때 PDF 파일 자체는 전송하지 않습니다. 문의를 보내면 이메일과 문의 내용을 답변과 본인 확인에 씁니다.
+
+### 누가 볼 수 있나요?
+
+현재 같은 가족인 사람들은 반려동물 기록과 누가 언제 돌봄을 기록했는지 볼 수 있습니다. 가족에서 나가거나 제외되면 그 가족 기록에 접근할 수 없습니다. PDF를 공유하면 휴대폰 공유 메뉴에서 직접 선택한 사람이나 앱이 파일을 받습니다. 돌봄 알림은 휴대폰에서 예약합니다. 알림 설정에 따라 잠금 화면에 반려동물 이름이나 돌봄 일정 이름이 보일 수 있습니다.
+
+- **계정과 가족 기록.** 가입·로그인하거나 기록을 주고받을 때 위에 적은 정보 중 필요한 항목을 암호화해 미국 동부에 있는 Neon, LLC의 서버로 보냅니다. Neon은 계정과 기록을 보관하고, 로그인한 사람이 소속 가족의 기록을 보도록 처리합니다. 가입 확인이나 비밀번호 재설정 때는 Neon의 인증 기능이 가입 이메일을 사용합니다. 운영자가 별도 발송 업체에 메일 발송을 맡기면 이메일 주소를 보내기 전에 그 업체와 처리 내용을 이 페이지에 알립니다. 보관 기간은 아래에 안내합니다. 국외 이전을 원하지 않으면 가입하지 않거나 기존 계정의 삭제를 요청할 수 있습니다. 로그인과 가족 간 기록 공유에는 이 전송이 필요합니다. [Neon 개인정보 문의처](mailto:privacy@databricks.com) · [업체 개인정보 안내](https://www.databricks.com/legal/privacynotice)
+- **앱 업데이트.** Shorebird 업데이트를 사용하는 버전은 설치별 번호, 앱·버전 정보, 업데이트 결과와 오류 정보를 보내 업데이트를 제공하고 설치 상태를 확인합니다. 여기에는 앱 회원 번호나 반려동물 기록이 들어가지 않습니다. [Shorebird 업데이트 정보](https://docs.shorebird.dev/system/what-shorebird-collects/)
+- **정책 페이지와 문의.** GitHub Pages는 정책 페이지 보안을 위해 방문자의 IP 주소를 기록합니다. 지원 이메일을 보내면 Google의 Gmail이 발신 주소, 문의 내용과 운영자의 답장을 처리합니다. 개인정보를 판매하거나 광고업체에 제공하지 않습니다. [GitHub Pages 방문 정보](https://docs.github.com/ko/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) · [Google 개인정보처리방침](https://policies.google.com/privacy?hl=ko)
+
+### 언제까지 보관하고, 탈퇴하면 어떻게 되나요?
+
+계정 정보는 계정을 사용하는 동안 보관합니다. 반려동물의 공유 기록은 해당 기록이나 가족 공간을 삭제할 때까지 보관합니다. 앱에서 비밀번호를 확인하거나 문의를 통해 본인 확인을 마치면, 아래 삭제 대상은 사용 중인 데이터베이스에서 지우고 로그인 계정과 세션도 삭제합니다.
+
+- **지워지는 정보.** 로그인 계정, 프로필, 가족 소속, 본인이 발급한 초대와 본인의 합류 시도 내역을 지웁니다. 다른 사람이 보낸 초대를 수락했다면 그 초대에서 내 회원 번호도 지웁니다. 이미 쓴 코드를 다시 쓸 수 없도록 사용 여부와 시각은 남깁니다. 본인의 일지 메모, 추가 투약 기록, 증상 기록에 직접 쓴 메모도 지웁니다. 예전에 속했던 가족에 쓴 기록에도 같은 규칙을 적용합니다.
+- **남은 가족이 보는 정보.** 예정된 돌봄·투약의 시각, 실제로 했거나 건너뛰었다고 기록한 시각과 상태, 체중·증상 수치와 수면 호흡수는 반려동물 이력에 남습니다. 다음 보호자가 일정에 따라 마지막으로 약을 준 기록을 확인하고 병원에서 그동안의 변화를 보여줄 수 있도록 하기 위해서입니다. 이 기록은 더 이상 탈퇴한 계정과 연결되지 않습니다. 돌봄 체크에는 개인 이름 대신 탈퇴한 구성원이 남긴 기록임을 표시합니다. 당시 일정을 아는 가족은 누가 기록했는지 짐작할 수 있습니다.
+- **그 밖의 가족 자료.** 선택 입력한 호흡수 기준을 포함한 반려동물 프로필, 일정, 리포트 생성 내역에서도 탈퇴한 계정과의 연결을 끊습니다. 반려동물 소개와 일정 설명은 가족이 함께 쓰는 글이라 가족에게 남습니다. 글 안에 직접 적은 사람 이름도 그대로 남을 수 있습니다.
+- **가족 대표가 탈퇴하면** 남은 사람 중 가장 먼저 합류한 사람이 대표가 됩니다. **마지막 한 명이 탈퇴하면** 현재 사용 중인 데이터베이스에서 가족 공간과 그 안의 반려동물 기록을 모두 지웁니다.
+
+삭제한 뒤에도 데이터베이스를 이전 시점으로 되돌릴 수 있는 기록에는 현재 설정상 **최대 6시간** 동안 삭제 전 정보가 남을 수 있습니다. 이미 저장하거나 보낸 PDF는 받은 사람이 보관합니다. 문의 메일은 요청 처리를 마치면 삭제합니다. 법령에 따라 보관할 의무가 있는 경우에는 해당 기간만 보관합니다. [Neon 복구 기록 안내](https://neon.com/docs/postgres/backup-restore/history-window)
+
+### 내 정보를 확인하거나 바꾸려면
+
+표시 이름은 **가족 → 설정**에서 직접 바꿀 수 있습니다. 본인이나 법정대리인은 개인정보 열람·정정·삭제·처리 정지를 요청할 수 있습니다. 가족이 함께 쓴 소개 글에 내 이름이 남았다면 그 부분을 지워 달라고 요청할 수도 있습니다. 개인정보 담당자 MoonHyung Ko에게 어떤 정보인지 알려 주세요. 본인 여부와 필요한 경우 대리 권한을 확인한 뒤 답변합니다. [문의 이메일](mailto:unisolm726@gmail.com) · [계정 삭제 요청 방법](../delete-account/#ko)
+
+개인정보 처리 방식이 바뀌면 변경 내용과 적용 시점을 이 페이지에 알립니다.
