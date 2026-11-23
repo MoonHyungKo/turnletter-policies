@@ -10,7 +10,7 @@ permalink: /privacy/
 
 [한국어로 읽기](#ko)
 
-Policy version of November 22, 2026. This policy covers both closed testing and public use of the Android app. TurnLetter helps families share the daily care of a pet with a chronic condition, including heart disease.
+First published November 22, 2026. Last updated November 23, 2026. This policy covers both closed testing and public use of the Android app. TurnLetter helps families share the daily care of a pet with a chronic condition, including heart disease.
 
 MoonHyung Ko operates TurnLetter. For a privacy question or a deletion request, contact [unisolm726@gmail.com](mailto:unisolm726@gmail.com).
 
@@ -18,7 +18,7 @@ MoonHyung Ko operates TurnLetter. For a privacy question or a deletion request, 
 
 - **Your account.** We use your email, display name and account ID to sign you in and identify your entries to your household. Neon Auth handles passwords, verification codes and sessions. Session information can include an IP address and the type of app or browser making the request. Your phone keeps its sign-in session in the operating system’s secure storage.
 - **Your household.** We store the household name, time zone, members, roles, invitations and join attempts to manage access and limit repeated code guesses. We store your reminder preferences and preferred weight unit.
-- **Your pets.** We store the pet name and species, optional birth date and profile notes, care schedules, quantities, dose details you enter, and dated care checks, weights, symptom values, sleeping breathing rates and notes. Families may enter a breathing-rate threshold their veterinarian provided for that pet. The phone counts your taps for 30 seconds or accepts a number you enter. Your household shares the resulting rate and time. The phone uses no camera or microphone for this feature. These support family checklists, refill reminders, trends and vet reports.
+- **Your pets.** We store the name and species you choose for each pet. You can also enter a species name, a birth date or an estimated age, and profile notes. We keep the date of an age estimate so the age shown on later reports stays current. If you enter a weight at registration, it becomes the first entry in the pet’s weight history. We store the date you choose or, if you leave it blank, the registration date. We also store care schedules, quantities, dose details you enter, and dated care checks, weights, symptom values, sleeping breathing rates and notes. Families may enter a breathing-rate threshold their veterinarian provided for that pet. The phone counts your taps for 30 seconds or accepts a number you enter. Your household shares the resulting rate and time. The phone uses no camera or microphone for this feature. These support family checklists, refill reminders, trends and vet reports.
 - **Reports and support.** The phone creates the PDF. To count report use, the app can send Neon an event with the household, pet, requesting account, selected period and creation time. The event contains no copy of the PDF. If you contact us, we use your email and message to answer or verify your request.
 
 ## Who can see it
@@ -52,7 +52,7 @@ If we change how we handle personal information, we will post the changes and wh
 
 [Read in English](#en)
 
-2026년 11월 22일자 방침입니다. 안드로이드 비공개 테스트에 참여하는 보호자와 정식 출시 후 이용하는 보호자 모두에게 적용합니다.
+2026년 11월 22일 처음 게시하고 2026년 11월 23일 수정했습니다. 안드로이드 비공개 테스트에 참여하는 보호자와 정식 출시 후 이용하는 보호자 모두에게 적용합니다.
 
 턴레터의 운영자는 MoonHyung Ko입니다. 개인정보 문의와 계정 삭제 요청은 [unisolm726@gmail.com](mailto:unisolm726@gmail.com)에서 받습니다.
 
@@ -60,7 +60,7 @@ If we change how we handle personal information, we will post the changes and wh
 
 - **계정.** 이메일, 표시 이름, 회원 번호로 로그인하고 가족에게 기록한 사람을 표시합니다. Neon Auth가 비밀번호, 인증 코드, 로그인 상태를 처리합니다. 로그인 정보에는 접속 IP 주소와 앱·브라우저 종류가 포함될 수 있습니다. 휴대폰은 로그인 상태를 기기의 보안 저장소에 보관합니다.
 - **가족.** 가족 이름과 시간대, 구성원·역할, 초대와 합류 시도를 보관해 접근 권한을 관리하고 반복적인 코드 추측을 제한합니다. 알림 설정과 체중 표시 단위도 저장합니다.
-- **반려동물.** 이름·종, 선택 입력한 생년월일·소개 메모, 돌봄 일정, 직접 입력한 약 수량·용량, 날짜별 돌봄 체크·체중·증상·수면 호흡수·메모를 보관합니다. 심장병 등 만성질환 반려동물을 함께 돌보는 가족은 수의사에게 받은 기준도 반려동물별로 입력할 수 있습니다. 30초 동안 누른 횟수로 계산하거나 직접 입력한 분당 호흡수와 시각을 가족이 공유합니다. 이 기능은 카메라나 마이크를 사용하지 않습니다. 가족이 마지막 기록을 확인하고 남은 약, 변화 추이, 병원용 리포트를 볼 때 사용합니다.
+- **반려동물.** 이름과 종을 보관합니다. 동물의 종류를 직접 적거나, 생년월일 또는 대략적인 나이와 소개 메모를 선택해서 입력할 수 있습니다. 추정 나이는 이후 리포트에 맞는 나이를 표시할 수 있도록 입력한 날짜와 함께 보관합니다. 등록할 때 체중을 입력하면 첫 체중 기록이 됩니다. 잰 날짜를 비우면 등록한 날짜로 저장합니다. 돌봄 일정, 직접 입력한 약 수량·용량, 날짜별 돌봄 체크·체중·증상·수면 호흡수·메모도 보관합니다. 심장병 등 만성질환 반려동물을 함께 돌보는 가족은 수의사에게 받은 기준도 반려동물별로 입력할 수 있습니다. 30초 동안 누른 횟수로 계산하거나 직접 입력한 분당 호흡수와 시각을 가족이 공유합니다. 이 기능은 카메라나 마이크를 사용하지 않습니다. 가족이 마지막 기록을 확인하고 남은 약, 변화 추이, 병원용 리포트를 볼 때 사용합니다.
 - **리포트와 문의.** PDF는 휴대폰에서 만듭니다. 이용 횟수를 세기 위해 리포트를 만든 가족·반려동물·계정, 생성 시각, 선택한 기간을 Neon에 기록할 수 있습니다. 이때 PDF 파일 자체는 전송하지 않습니다. 문의를 보내면 이메일과 문의 내용을 답변과 본인 확인에 씁니다.
 
 ### 누가 볼 수 있나요?
