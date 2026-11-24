@@ -10,7 +10,7 @@ permalink: /privacy/
 
 [한국어로 읽기](#ko)
 
-First published November 22, 2026. Last updated November 23, 2026. This policy covers both closed testing and public use of the Android app. TurnLetter helps families share the daily care of a pet with a chronic condition, including heart disease.
+First published November 22, 2026. Revised and effective November 24, 2026. This revision covers account email delivery and the handling of purchase data when the paid family pass becomes available. This policy covers Android closed testing and public use.
 
 MoonHyung Ko operates TurnLetter. For a privacy question or a deletion request, contact [unisolm726@gmail.com](mailto:unisolm726@gmail.com).
 
@@ -23,13 +23,18 @@ MoonHyung Ko operates TurnLetter. For a privacy question or a deletion request, 
 
 ## Who can see it
 
+**Payments.** Google Play handles checkout and payment details. RevenueCat, Inc. processes a separate customer identifier, purchase history, and technical information to check local prices, receipts, transfers and refunds, and to provide purchase statistics. Before a purchase account is linked, the price preview uses an identifier for that installation. We send no pet records, names or contact email to RevenueCat for these checks. Our US-hosted Neon database links the buyer to a random billing ID and a verified purchase reference. Other caregivers see only whether their family can use the app. [RevenueCat’s Google Play disclosures](https://www.revenuecat.com/docs/platform-resources/google-platform-resources/google-plays-data-safety)
+
 Current household members can see the shared pet records, who logged care and when. A person who leaves or is removed loses access to that household. The recipient of a PDF is the person or app you choose in your phone’s share menu. Your phone schedules reminders locally. Depending on your notification settings, a pet’s name or the name of a care task may appear on the lock screen.
 
-- **Accounts and family records.** When you sign up, sign in or sync records, the app sends the relevant account and household data described above over an encrypted connection to Neon, LLC in the eastern United States. Neon hosts the database, authenticates users and makes records available to the right household. Its authentication service uses your email address to deliver verification and password-reset messages. If we engage a separate email delivery provider, we will name it here and explain what it handles before sending it users’ addresses. The retention periods are set out below. If you prefer not to transfer your data, you can choose not to create an account or request deletion of an existing account. Signing in and sharing records require this transfer. [Neon privacy contact](mailto:privacy@databricks.com) · [Provider privacy notice](https://www.databricks.com/legal/privacynotice)
+- **Accounts and family records.** When you sign up, sign in or sync records, the app sends the relevant account and household data described above over an encrypted connection to Neon, LLC in the eastern United States. Neon hosts the database, authenticates users and makes records available to the right household. Its authentication service uses your email address to deliver verification and password-reset messages. The retention periods are set out below. If you prefer not to transfer your data, you can choose not to create an account or request deletion of an existing account. Signing in and sharing records require this transfer. [Neon privacy contact](mailto:privacy@databricks.com) · [Provider privacy notice](https://www.databricks.com/legal/privacynotice)
+- **Account emails.** Signup and password-reset emails sent through Resend come from `account@turnletter.sunburstvisual.com`. When you request one, Neon sends your email address and the message, including the verification code, over an encrypted connection to Plus Five Five, Inc., the US company that operates Resend. Resend sends these emails from Tokyo, Japan, and handles delivery failures. On the free plan it stores email content and delivery logs in the United States for 30 days. You can contact TurnLetter at the support address above about your data. [Resend’s sending regions](https://resend.com/docs/dashboard/domains/regions) · [Processing and retention](https://resend.com/security/gdpr) · [Privacy contact](https://resend.com/legal/privacy-policy)
 - **App updates.** Versions using Shorebird send an installation identifier, app and release details, and update results or errors to deliver updates and monitor installation. Pet records and your TurnLetter account ID are excluded. [Shorebird update data](https://docs.shorebird.dev/system/what-shorebird-collects/)
 - **Policy pages and support.** GitHub Pages records visitors’ IP addresses to secure these pages. If you email support, Google’s Gmail handles your email address, message and our reply. We do not sell personal data or give it to advertisers. [GitHub Pages privacy information](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) · [Google’s privacy policy](https://policies.google.com/privacy?hl=en)
 
 ## How long records last and what deletion changes
+
+Deleting the buyer’s account removes the purchase link from TurnLetter. We keep the separate billing ID on a private deletion list until we confirm removal of the customer profile with RevenueCat. Google Play may retain its own order records. A refund locks access and keeps the household’s records.
 
 Account details are kept while the account is active. Shared pet records are kept for the household until removed or until the household is deleted. After we verify your password in the app or confirm your identity through support, we delete the items listed below from the active database and remove your sign-in account and sessions.
 
@@ -52,7 +57,7 @@ If we change how we handle personal information, we will post the changes and wh
 
 [Read in English](#en)
 
-2026년 11월 22일 처음 게시하고 2026년 11월 23일 수정했습니다. 안드로이드 비공개 테스트에 참여하는 보호자와 정식 출시 후 이용하는 보호자 모두에게 적용합니다.
+2026년 11월 22일 처음 게시했고, 이번 개정본은 2026년 11월 24일부터 적용합니다. 가입·비밀번호 재설정 메일의 발송 방식과 유료 가족 이용권 도입 시 구매 정보의 처리 방법을 담았습니다. 안드로이드 비공개 테스트와 정식 출시 후 이용에 적용합니다.
 
 턴레터의 운영자는 MoonHyung Ko입니다. 개인정보 문의와 계정 삭제 요청은 [unisolm726@gmail.com](mailto:unisolm726@gmail.com)에서 받습니다.
 
@@ -65,13 +70,18 @@ If we change how we handle personal information, we will post the changes and wh
 
 ### 누가 볼 수 있나요?
 
+**결제.** Google Play가 결제와 결제수단 정보를 처리합니다. 미국 업체 RevenueCat, Inc.는 별도 식별번호, 구매 내역과 기기·스토어 정보를 이용해 가격·구매·복원·이전·환불을 확인하고 구매 통계를 냅니다. 구매 계정을 연결하기 전에 가격을 조회할 때는 설치별 번호를 씁니다. 결제 확인에 보호자의 이름·이메일이나 반려동물 기록을 보내지 않습니다. 미국에 있는 Neon에는 구매 계정과 임의의 결제 번호, 확인된 거래의 연결을 보관합니다. 가족 구성원에게는 가족 이용 가능 여부만 표시합니다. [RevenueCat의 구글 플레이 수집 항목](https://www.revenuecat.com/docs/platform-resources/google-platform-resources/google-plays-data-safety)
+
 현재 같은 가족인 사람들은 반려동물 기록과 누가 언제 돌봄을 기록했는지 볼 수 있습니다. 가족에서 나가거나 제외되면 그 가족 기록에 접근할 수 없습니다. PDF를 공유하면 휴대폰 공유 메뉴에서 직접 선택한 사람이나 앱이 파일을 받습니다. 돌봄 알림은 휴대폰에서 예약합니다. 알림 설정에 따라 잠금 화면에 반려동물 이름이나 돌봄 일정 이름이 보일 수 있습니다.
 
-- **계정과 가족 기록.** 가입·로그인하거나 기록을 주고받을 때 위에 적은 정보 중 필요한 항목을 암호화해 미국 동부에 있는 Neon, LLC의 서버로 보냅니다. Neon은 계정과 기록을 보관하고, 로그인한 사람이 소속 가족의 기록을 보도록 처리합니다. 가입 확인이나 비밀번호 재설정 때는 Neon의 인증 기능이 가입 이메일을 사용합니다. 운영자가 별도 발송 업체에 메일 발송을 맡기면 이메일 주소를 보내기 전에 그 업체와 처리 내용을 이 페이지에 알립니다. 보관 기간은 아래에 안내합니다. 국외 이전을 원하지 않으면 가입하지 않거나 기존 계정의 삭제를 요청할 수 있습니다. 로그인과 가족 간 기록 공유에는 이 전송이 필요합니다. [Neon 개인정보 문의처](mailto:privacy@databricks.com) · [업체 개인정보 안내](https://www.databricks.com/legal/privacynotice)
+- **계정과 가족 기록.** 가입·로그인하거나 기록을 주고받을 때 위에 적은 정보 중 필요한 항목을 암호화해 미국 동부에 있는 Neon, LLC의 서버로 보냅니다. Neon은 계정과 기록을 보관하고, 로그인한 사람이 소속 가족의 기록을 보도록 처리합니다. 가입 확인이나 비밀번호 재설정 때는 Neon의 인증 기능이 가입 이메일을 사용합니다. 보관 기간은 아래에 안내합니다. 국외 이전을 원하지 않으면 가입하지 않거나 기존 계정의 삭제를 요청할 수 있습니다. 로그인과 가족 간 기록 공유에는 이 전송이 필요합니다. [Neon 개인정보 문의처](mailto:privacy@databricks.com) · [업체 개인정보 안내](https://www.databricks.com/legal/privacynotice)
+- **가입·비밀번호 재설정 메일.** Resend를 통해 보내는 메일의 발신 주소는 `account@turnletter.sunburstvisual.com`입니다. 보호자가 메일을 요청할 때마다 Neon은 받을 이메일 주소와 인증 코드가 담긴 메일 내용을 암호화된 연결로 미국 업체인 Plus Five Five, Inc.에 전달합니다. 이 업체가 운영하는 Resend는 일본 도쿄에서 메일을 발송하고 전송 실패를 처리합니다. 무료 요금제에서 메일 내용과 전송 기록은 미국에 30일간 보관됩니다. 내 정보에 관한 문의는 위의 턴레터 지원 이메일로 보내 주세요. [Resend 발송 지역](https://resend.com/docs/dashboard/domains/regions) · [처리 국가·보관 기간](https://resend.com/security/gdpr) · [개인정보 문의처](https://resend.com/legal/privacy-policy)
 - **앱 업데이트.** Shorebird 업데이트를 사용하는 버전은 설치별 번호, 앱·버전 정보, 업데이트 결과와 오류 정보를 보내 업데이트를 제공하고 설치 상태를 확인합니다. 여기에는 앱 회원 번호나 반려동물 기록이 들어가지 않습니다. [Shorebird 업데이트 정보](https://docs.shorebird.dev/system/what-shorebird-collects/)
 - **정책 페이지와 문의.** GitHub Pages는 정책 페이지 보안을 위해 방문자의 IP 주소를 기록합니다. 지원 이메일을 보내면 Google의 Gmail이 발신 주소, 문의 내용과 운영자의 답장을 처리합니다. 개인정보를 판매하거나 광고업체에 제공하지 않습니다. [GitHub Pages 방문 정보](https://docs.github.com/ko/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) · [Google 개인정보처리방침](https://policies.google.com/privacy?hl=ko)
 
 ### 언제까지 보관하고, 탈퇴하면 어떻게 되나요?
+
+구매자가 탈퇴하면 턴레터에서 계정과 거래의 연결을 삭제합니다. RevenueCat의 고객 정보 삭제를 확인할 때까지만 별도 결제 번호를 비공개 처리 목록에 보관합니다. Google Play에는 자체 기준에 따라 주문 내역이 남을 수 있습니다. 환불되면 가족 이용이 잠기며 가족 돌봄 기록은 유지됩니다.
 
 계정 정보는 계정을 사용하는 동안 보관합니다. 반려동물의 공유 기록은 해당 기록이나 가족 공간을 삭제할 때까지 보관합니다. 앱에서 비밀번호를 확인하거나 문의를 통해 본인 확인을 마치면, 아래 삭제 대상은 사용 중인 데이터베이스에서 지우고 로그인 계정과 세션도 삭제합니다.
 
