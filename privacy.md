@@ -10,9 +10,9 @@ permalink: /privacy/
 
 [한국어로 읽기](#ko)
 
-First published November 22, 2026. Revised and effective November 24, 2026. This revision covers account email delivery and the handling of purchase data when the paid family pass becomes available. This policy covers Android closed testing and public use.
+First published November 22, 2026. Revised November 24, 2026 to cover account email delivery and the handling of purchase data when the paid family pass becomes available. This revision, effective November 29, 2026, names the business that operates TurnLetter. This policy covers Android closed testing and public use.
 
-MoonHyung Ko operates TurnLetter. For a privacy question or a deletion request, contact [unisolm726@gmail.com](mailto:unisolm726@gmail.com).
+TurnLetter is operated by Decenco Solution, a sole proprietorship owned by Moonhyung Ko. For a privacy question or a deletion request, contact [unisolm726@gmail.com](mailto:unisolm726@gmail.com).
 
 ## What we use and why
 
@@ -47,7 +47,7 @@ After a deletion, the database’s instant-restore history can contain the earli
 
 ## Your choices and privacy requests
 
-You can change your display name in **Family → Settings**. You or your legal representative can ask to see, correct or delete your personal information, or ask us to stop processing it. You can also ask us to remove a name from a shared description. Tell the operator which information you mean. We verify your identity and, where relevant, the representative’s authority before responding. Contact MoonHyung Ko at [unisolm726@gmail.com](mailto:unisolm726@gmail.com). [Request account deletion](../delete-account/)
+You can change your display name in **Family → Settings**. You or your legal representative can ask to see, correct or delete your personal information, or ask us to stop processing it. You can also ask us to remove a name from a shared description. Tell the operator which information you mean. We verify your identity and, where relevant, the representative’s authority before responding. Contact Moonhyung Ko at [unisolm726@gmail.com](mailto:unisolm726@gmail.com). [Request account deletion](../delete-account/)
 
 If we change how we handle personal information, we will post the changes and when they take effect on this page.
 
@@ -57,9 +57,9 @@ If we change how we handle personal information, we will post the changes and wh
 
 [Read in English](#en)
 
-2026년 11월 22일 처음 게시했고, 이번 개정본은 2026년 11월 24일부터 적용합니다. 가입·비밀번호 재설정 메일의 발송 방식과 유료 가족 이용권 도입 시 구매 정보의 처리 방법을 담았습니다. 안드로이드 비공개 테스트와 정식 출시 후 이용에 적용합니다.
+2026년 11월 22일 처음 게시했고, 11월 24일 가입·비밀번호 재설정 메일의 발송 방식과 유료 가족 이용권 도입 시 구매 정보의 처리 방법을 담아 개정했습니다. 이번 개정본은 턴레터를 운영하는 사업자 이름을 밝히며 2026년 11월 29일부터 적용합니다. 안드로이드 비공개 테스트와 정식 출시 후 이용에 적용합니다.
 
-턴레터의 운영자는 MoonHyung Ko입니다. 개인정보 문의와 계정 삭제 요청은 [unisolm726@gmail.com](mailto:unisolm726@gmail.com)에서 받습니다.
+턴레터는 디센코솔루션(Decenco Solution, 대표 고문형)이 운영합니다. 개인정보 문의와 계정 삭제 요청은 [unisolm726@gmail.com](mailto:unisolm726@gmail.com)에서 받습니다.
 
 ### 어떤 정보를 왜 쓰나요?
 
@@ -94,6 +94,6 @@ If we change how we handle personal information, we will post the changes and wh
 
 ### 내 정보를 확인하거나 바꾸려면
 
-표시 이름은 **가족 → 설정**에서 직접 바꿀 수 있습니다. 본인이나 법정대리인은 개인정보 열람·정정·삭제·처리 정지를 요청할 수 있습니다. 가족이 함께 쓴 소개 글에 내 이름이 남았다면 그 부분을 지워 달라고 요청할 수도 있습니다. 개인정보 담당자 MoonHyung Ko에게 어떤 정보인지 알려 주세요. 본인 여부와 필요한 경우 대리 권한을 확인한 뒤 답변합니다. [문의 이메일](mailto:unisolm726@gmail.com) · [계정 삭제 요청 방법](../delete-account/#ko)
+표시 이름은 **가족 → 설정**에서 직접 바꿀 수 있습니다. 본인이나 법정대리인은 개인정보 열람·정정·삭제·처리 정지를 요청할 수 있습니다. 가족이 함께 쓴 소개 글에 내 이름이 남았다면 그 부분을 지워 달라고 요청할 수도 있습니다. 개인정보 담당자 고문형(Moonhyung Ko)에게 어떤 정보인지 알려 주세요. 본인 여부와 필요한 경우 대리 권한을 확인한 뒤 답변합니다. [문의 이메일](mailto:unisolm726@gmail.com) · [계정 삭제 요청 방법](../delete-account/#ko)
 
 개인정보 처리 방식이 바뀌면 변경 내용과 적용 시점을 이 페이지에 알립니다.
