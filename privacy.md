@@ -10,7 +10,7 @@ permalink: /privacy/
 
 [한국어로 읽기](#ko)
 
-First published November 22, 2026. Revised November 24, 2026 to cover account email delivery and the handling of purchase data when the paid family pass becomes available. This revision, effective November 29, 2026, names the business that operates TurnLetter. This policy covers Android closed testing and public use.
+First published November 22, 2026. Revised November 24, 2026 to cover account email delivery and the handling of purchase data when the paid family pass becomes available. The November 29, 2026 revision named the business that operates TurnLetter. The December 13, 2026 revision explains how the payment service may estimate a country from an IP address. This policy covers Android closed testing and public use.
 
 TurnLetter is operated by Decenco Solution, a sole proprietorship owned by Moonhyung Ko. For a privacy question or a deletion request, contact [unisolm726@gmail.com](mailto:unisolm726@gmail.com).
 
@@ -23,7 +23,7 @@ TurnLetter is operated by Decenco Solution, a sole proprietorship owned by Moonh
 
 ## Who can see it
 
-**Payments.** Google Play handles checkout and payment details. RevenueCat, Inc. processes a separate customer identifier, purchase history, and technical information to check local prices, receipts, transfers and refunds, and to provide purchase statistics. Before a purchase account is linked, the price preview uses an identifier for that installation. We send no pet records, names or contact email to RevenueCat for these checks. Our US-hosted Neon database links the buyer to a random billing ID and a verified purchase reference. Other caregivers see only whether their family can use the app. [RevenueCat’s Google Play disclosures](https://www.revenuecat.com/docs/platform-resources/google-platform-resources/google-plays-data-safety)
+**Payments.** Google Play handles checkout and payment details. RevenueCat, Inc. processes a separate customer identifier, purchase history, and technical information to check local prices, receipts, transfers and refunds, and to provide purchase statistics. Before a purchase account is linked, the price preview uses an identifier for that installation. If the transaction country is unavailable, RevenueCat may estimate the country from the last IP address for purchase statistics. It keeps the country and discards the IP address used for this estimate. TurnLetter does not use your precise location. We send no pet records, names or contact email to RevenueCat for these checks. Our US-hosted Neon database links the buyer to a random billing ID and a verified purchase reference. Other caregivers see only whether their family can use the app. [RevenueCat’s Google Play disclosures](https://www.revenuecat.com/docs/platform-resources/google-platform-resources/google-plays-data-safety)
 
 Current household members can see the shared pet records, who logged care and when. A person who leaves or is removed loses access to that household. The recipient of a PDF is the person or app you choose in your phone’s share menu. Your phone schedules reminders locally. Depending on your notification settings, a pet’s name or the name of a care task may appear on the lock screen.
 
@@ -57,7 +57,7 @@ If we change how we handle personal information, we will post the changes and wh
 
 [Read in English](#en)
 
-2026년 11월 22일 처음 게시했고, 11월 24일 가입·비밀번호 재설정 메일의 발송 방식과 유료 가족 이용권 도입 시 구매 정보의 처리 방법을 담아 개정했습니다. 이번 개정본은 턴레터를 운영하는 사업자 이름을 밝히며 2026년 11월 29일부터 적용합니다. 안드로이드 비공개 테스트와 정식 출시 후 이용에 적용합니다.
+2026년 11월 22일 처음 게시했고, 11월 24일 가입·비밀번호 재설정 메일의 발송 방식과 유료 가족 이용권 도입 시 구매 정보의 처리 방법을 담아 개정했습니다. 2026년 11월 29일에는 턴레터를 운영하는 사업자 이름을 밝혔습니다. 2026년 12월 13일에는 결제 서비스가 접속 IP 주소로 국가를 추정할 수 있다는 설명을 추가했습니다. 안드로이드 비공개 테스트와 정식 출시 후 이용에 적용합니다.
 
 턴레터는 디센코솔루션(Decenco Solution, 대표 고문형)이 운영합니다. 개인정보 문의와 계정 삭제 요청은 [unisolm726@gmail.com](mailto:unisolm726@gmail.com)에서 받습니다.
 
@@ -70,7 +70,7 @@ If we change how we handle personal information, we will post the changes and wh
 
 ### 누가 볼 수 있나요?
 
-**결제.** Google Play가 결제와 결제수단 정보를 처리합니다. 미국 업체 RevenueCat, Inc.는 별도 식별번호, 구매 내역과 기기·스토어 정보를 이용해 가격·구매·복원·이전·환불을 확인하고 구매 통계를 냅니다. 구매 계정을 연결하기 전에 가격을 조회할 때는 설치별 번호를 씁니다. 결제 확인에 보호자의 이름·이메일이나 반려동물 기록을 보내지 않습니다. 미국에 있는 Neon에는 구매 계정과 임의의 결제 번호, 확인된 거래의 연결을 보관합니다. 가족 구성원에게는 가족 이용 가능 여부만 표시합니다. [RevenueCat의 구글 플레이 수집 항목](https://www.revenuecat.com/docs/platform-resources/google-platform-resources/google-plays-data-safety)
+**결제.** Google Play가 결제와 결제수단 정보를 처리합니다. 미국 업체 RevenueCat, Inc.는 별도 식별번호, 구매 내역과 기기·스토어 정보를 이용해 가격·구매·복원·이전·환불을 확인하고 구매 통계를 냅니다. 구매 계정을 연결하기 전에 가격을 조회할 때는 설치별 번호를 씁니다. 거래 국가를 확인할 수 없으면 RevenueCat은 마지막 접속 IP 주소로 국가를 추정하여 구매 통계에 쓸 수 있습니다. 이때 국가 정보는 남지만 국가 판정에 쓴 IP 주소는 폐기됩니다. 턴레터는 휴대폰의 정밀 위치를 사용하지 않습니다. 결제 확인에 보호자의 이름·이메일이나 반려동물 기록을 보내지 않습니다. 미국에 있는 Neon에는 구매 계정과 임의의 결제 번호, 확인된 거래의 연결을 보관합니다. 가족 구성원에게는 가족 이용 가능 여부만 표시합니다. [RevenueCat의 구글 플레이 수집 항목](https://www.revenuecat.com/docs/platform-resources/google-platform-resources/google-plays-data-safety)
 
 현재 같은 가족인 사람들은 반려동물 기록과 누가 언제 돌봄을 기록했는지 볼 수 있습니다. 가족에서 나가거나 제외되면 그 가족 기록에 접근할 수 없습니다. PDF를 공유하면 휴대폰 공유 메뉴에서 직접 선택한 사람이나 앱이 파일을 받습니다. 돌봄 알림은 휴대폰에서 예약합니다. 알림 설정에 따라 잠금 화면에 반려동물 이름이나 돌봄 일정 이름이 보일 수 있습니다.
 
