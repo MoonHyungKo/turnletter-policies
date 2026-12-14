@@ -12,6 +12,8 @@ permalink: /privacy/
 
 First published November 22, 2026. Revised November 24, 2026 to cover account email delivery and the handling of purchase data when the paid family pass becomes available. The November 29, 2026 revision named the business that operates TurnLetter. The December 13, 2026 revision explains how the payment service may estimate a country from an IP address. This policy covers Android closed testing and public use.
 
+**Revision effective 2026-12-15 · Reports, blocks and consent records**
+
 TurnLetter is operated by Decenco Solution, a sole proprietorship owned by Moonhyung Ko. For a privacy question or a deletion request, contact [unisolm726@gmail.com](mailto:unisolm726@gmail.com).
 
 ## What we use and why
@@ -20,6 +22,14 @@ TurnLetter is operated by Decenco Solution, a sole proprietorship owned by Moonh
 - **Your household.** We store the household name, time zone, members, roles, invitations and join attempts to manage access and limit repeated code guesses. We store your reminder preferences and preferred weight unit.
 - **Your pets.** We store the name and species you choose for each pet. You can also enter a species name, a birth date or an estimated age, and profile notes. We keep the date of an age estimate so the age shown on later reports stays current. If you enter a weight at registration, it becomes the first entry in the pet’s weight history. We store the date you choose or, if you leave it blank, the registration date. We also store care schedules, quantities, dose details you enter, and dated care checks, weights, symptom values, sleeping breathing rates and notes. Families may enter a breathing-rate threshold their veterinarian provided for that pet. The phone counts your taps for 30 seconds or accepts a number you enter. Your household shares the resulting rate and time. The phone uses no camera or microphone for this feature. These support family checklists, refill reminders, trends and vet reports.
 - **Reports and support.** The phone creates the PDF. To count report use, the app can send Neon an event with the household, pet, requesting account, selected period and creation time. The event contains no copy of the PDF. If you contact us, we use your email and message to answer or verify your request.
+
+## Optional reports and blocks
+
+To review reports and communicate outcomes, we store identifiers for the reporter, household, target and author, the reason and the times of receipt and resolution. A note report includes the text shown before submission. Reporting only a caregiver does not attach the text. We show outcomes in My reports in Settings and use your registered email to verify appeals. We keep your account identifier, terms version and consent time until account deletion. Reports are not shown to family members.
+
+We delete report data on the first daily cleanup after 30 days from resolution. If reopened, we keep it during review and count 30 days from final resolution. Deleting the reporter’s account, a linked author’s account or the household may remove reports sooner. Deleting a report does not delete the original care record.
+
+To apply blocks to your screen and future veterinary reports, we store the household, viewer and target identifiers and target type. Your blocks are deleted when you clear them or leave the household. If a caregiver you blocked deletes their account, we remove the block on that caregiver. If they only leave the household, the block remains so their remaining notes stay hidden. You can use care records without reporting or blocking.
 
 ## Who can see it
 
@@ -59,6 +69,8 @@ If we change how we handle personal information, we will post the changes and wh
 
 2026년 11월 22일 처음 게시했고, 11월 24일 가입·비밀번호 재설정 메일의 발송 방식과 유료 가족 이용권 도입 시 구매 정보의 처리 방법을 담아 개정했습니다. 2026년 11월 29일에는 턴레터를 운영하는 사업자 이름을 밝혔습니다. 2026년 12월 13일에는 결제 서비스가 접속 IP 주소로 국가를 추정할 수 있다는 설명을 추가했습니다. 안드로이드 비공개 테스트와 정식 출시 후 이용에 적용합니다.
 
+**2026년 12월 15일 개정·시행 · 신고·차단, 동의 기록의 이용과 보관 기간**
+
 턴레터는 디센코솔루션(Decenco Solution, 대표 고문형)이 운영합니다. 개인정보 문의와 계정 삭제 요청은 [unisolm726@gmail.com](mailto:unisolm726@gmail.com)에서 받습니다.
 
 ### 어떤 정보를 왜 쓰나요?
@@ -67,6 +79,14 @@ If we change how we handle personal information, we will post the changes and wh
 - **가족.** 가족 이름과 시간대, 구성원·역할, 초대와 합류 시도를 보관해 접근 권한을 관리하고 반복적인 코드 추측을 제한합니다. 알림 설정과 체중 표시 단위도 저장합니다.
 - **반려동물.** 이름과 종을 보관합니다. 동물의 종류를 직접 적거나, 생년월일 또는 대략적인 나이와 소개 메모를 선택해서 입력할 수 있습니다. 추정 나이는 이후 리포트에 맞는 나이를 표시할 수 있도록 입력한 날짜와 함께 보관합니다. 등록할 때 체중을 입력하면 첫 체중 기록이 됩니다. 잰 날짜를 비우면 등록한 날짜로 저장합니다. 돌봄 일정, 직접 입력한 약 수량·용량, 날짜별 돌봄 체크·체중·증상·수면 호흡수·메모도 보관합니다. 심장병 등 만성질환 반려동물을 함께 돌보는 가족은 수의사에게 받은 기준도 반려동물별로 입력할 수 있습니다. 30초 동안 누른 횟수로 계산하거나 직접 입력한 분당 호흡수와 시각을 가족이 공유합니다. 이 기능은 카메라나 마이크를 사용하지 않습니다. 가족이 마지막 기록을 확인하고 남은 약, 변화 추이, 병원용 리포트를 볼 때 사용합니다.
 - **리포트와 문의.** PDF는 휴대폰에서 만듭니다. 이용 횟수를 세기 위해 리포트를 만든 가족·반려동물·계정, 생성 시각, 선택한 기간을 Neon에 기록할 수 있습니다. 이때 PDF 파일 자체는 전송하지 않습니다. 문의를 보내면 이메일과 문의 내용을 답변과 본인 확인에 씁니다.
+
+### 신고와 차단을 선택한 경우
+
+신고를 확인하고 처리 결과를 안내하기 위해 신고자·가족·신고 대상과 작성자를 구별하는 번호, 사유, 접수·처리 시각을 저장합니다. 메모 신고에는 전송 전 확인한 글이 포함됩니다. 보호자만 신고하면 글은 첨부되지 않습니다. 결과는 설정의 ‘내 신고 내역’에 표시합니다. 재검토를 요청하면 가입 이메일로 본인을 확인합니다. 가족 메모 작성에 동의하면 계정 번호, 약관 버전과 동의 시각을 탈퇴할 때까지 보관합니다. 신고 내역은 가족에게 표시하지 않습니다.
+
+신고 자료는 처리가 끝난 날부터 30일이 지나면 다음 정기 삭제 때 지웁니다. 정기 삭제는 하루에 한 번 진행합니다. 이의 신청으로 다시 검토하는 동안에는 보관하고, 최종 처리를 마친 날부터 30일을 셉니다. 신고자나 연결된 작성자의 계정 또는 가족이 삭제되면 관련 신고 자료가 더 일찍 삭제될 수 있습니다. 신고 자료를 파기해도 원래 돌봄 기록은 그대로 남습니다.
+
+차단을 선택하면 내 화면과 이후 만드는 병원용 문서에 반영하기 위해 가족·차단한 사람·대상의 구별 번호와 대상 종류를 저장합니다. 차단을 모두 해제하거나 내가 그 가족을 떠나면 내 차단 내역이 삭제됩니다. 차단한 보호자가 턴레터 계정을 삭제하면 그 보호자에 대한 차단 내역도 지워집니다. 보호자가 가족에서만 나가면 남아 있는 글을 계속 가리기 위해 차단을 유지합니다. 신고와 차단을 이용하지 않아도 돌봄 기록을 사용할 수 있습니다.
 
 ### 누가 볼 수 있나요?
 
