@@ -14,6 +14,16 @@ First published November 22, 2026. Revised and effective November 29, 2026. You 
 
 **Revision effective 2026-12-15 · Deletion of reports, blocks and consent records**
 
+**December 20, 2026 · Web deletion added**
+
+## Delete without the app
+
+**[Verify your identity and request deletion](https://turnletter-account.pages.dev/#en)**
+
+Use your sign-in email and TurnLetter password. You do not need inbox access or a family pass. Check what will happen to your household and purchases before you confirm. Verification alone does not delete your account.
+
+Keep the window open to see the result. Verification and status checks each last up to five minutes. If you lose the window after submitting, email us to check the status before trying again. If you cannot use your password, ask for help by email. Never send a password or verification code.
+
 ## Request deletion by email
 
 You can ask Decenco Solution to delete your account and its associated data even if you have uninstalled the app.
@@ -49,6 +59,16 @@ While you still belong to the household, you can open one of your own weight, sy
 2026년 11월 22일 처음 게시했고, 가족 이용권 도입과 운영자 사업자 이름을 반영한 개정본은 2026년 11월 29일부터 적용했습니다. 비공개 테스트 중에도, 정식 출시 후에도 삭제를 요청할 수 있습니다. 앱을 지운 뒤에는 아래 이메일로 요청하세요.
 
 **2026년 12월 15일 개정·시행 · 탈퇴 시 신고·차단과 동의 기록의 삭제 범위**
+
+**2026년 12월 20일 · 웹에서 직접 삭제하는 방법 추가**
+
+### 앱 없이 직접 삭제하기
+
+**[앱 없이 본인 확인](https://turnletter-account.pages.dev/#ko)**
+
+가입 이메일 주소와 턴레터 비밀번호를 입력하세요. 메일함을 열거나 이용권을 구매할 필요는 없습니다. 본인 확인 뒤 가족 기록과 이용권에 미치는 영향을 읽고 **내 계정 삭제 요청**을 따로 눌러야 삭제가 진행됩니다.
+
+결과는 같은 창에서 확인하세요. 본인 확인과 결과 조회는 각각 최대 5분간 유효합니다. 요청 후 창을 닫았다면 다시 요청하기 전에 아래 이메일로 처리 상태를 문의하세요. 비밀번호를 잊었다면 다른 주소로도 문의할 수 있습니다. 비밀번호나 확인번호는 보내지 마세요.
 
 ### 앱 없이 이메일로 요청하기
 
