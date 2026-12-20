@@ -25,6 +25,8 @@ TurnLetter is operated by Decenco Solution, a sole proprietorship owned by Moonh
 
 **Web account deletion · Effective December 20, 2026.** To verify your request, the separate deletion page sends your sign-in email and password over an encrypted connection to our service on Neon in the US. We use Neon Auth to check them and read your household role, member count and purchase links to explain what will change. We show the result in the same window. The verification and status checks each last up to five minutes. The page keeps the temporary confirmation in memory, outside the URL and browser storage. To limit attempts and prevent repeated requests, our service retains coded identifiers, counters and a summary fingerprint for up to five minutes of use. Expired entries are cleared on the next check.
 
+**Optional deletion emails.** If you request this option, we send a code to another address you provide. After you verify it and request deletion, we send a receipt. We request a final email when this page confirms deletion. Your sign-in address stays the same. You can delete your account and see the result on this page without choosing email. The code lasts up to three minutes. Encrypted confirmations containing the address last up to three minutes for verification and five minutes for status checks. To limit sending, we use coded account and recipient identifiers for up to one hour and an overall count for up to 24 hours. Expired entries are cleared on the next check. Each time we send a message, we send the new address and message over an encrypted connection to Resend. The provider, countries and 30-day retention period are the same as for account emails below.
+
 ## Optional reports and blocks
 
 To review reports and communicate outcomes, we store identifiers for the reporter, household, target and author, the reason and the times of receipt and resolution. A note report includes the text shown before submission. Reporting only a caregiver does not attach the text. We show outcomes in My reports in Settings and use your registered email to verify appeals. We keep your account identifier, terms version and consent time until account deletion. Reports are not shown to family members.
@@ -84,6 +86,8 @@ If we change how we handle personal information, we will post the changes and wh
 - **리포트와 문의.** PDF는 휴대폰에서 만듭니다. 이용 횟수를 세기 위해 리포트를 만든 가족·반려동물·계정, 생성 시각, 선택한 기간을 Neon에 기록할 수 있습니다. 이때 PDF 파일 자체는 전송하지 않습니다. 문의를 보내면 이메일과 문의 내용을 답변과 본인 확인에 씁니다.
 
 **웹에서 계정 삭제 · 2026년 12월 20일 시행.** 전용 화면에서 가입 이메일 주소와 비밀번호를 미국에 있는 턴레터의 Neon 서버로 암호화해 보냅니다. Neon Auth로 본인을 확인하고 가족 내 역할, 인원수와 구매 연결을 확인해 삭제에 따른 영향을 안내합니다. 결과는 같은 창에 표시합니다. 본인 확인과 결과 조회는 각각 최대 5분간 유효합니다. 화면은 임시 확인 값을 메모리에서만 사용하며 주소나 브라우저 저장소에 넣지 않습니다. 서버는 시도 횟수 제한과 중복 방지를 위해 변환한 구별 값, 횟수와 상태 비교 값을 최대 5분간 사용합니다. 기간이 지난 항목은 다음 확인 요청 때 지웁니다.
+
+**다른 이메일로 받는 탈퇴 안내 · 선택 사항.** 신청한 경우에만 본인이 입력한 다른 주소로 확인번호를 보냅니다. 주소를 확인하고 삭제를 요청하면 접수 안내를 보내고 이 창에서 삭제 완료를 확인할 때 완료 안내를 보냅니다. 가입 주소는 바뀌지 않습니다. 발송을 선택하지 않아도 같은 창에서 신청하고 결과를 볼 수 있습니다. 확인번호는 최대 3분, 새 주소를 담은 암호화된 확인 값은 수신 확인과 결과 조회에 각각 최대 3분과 5분 사용합니다. 발송 횟수를 제한할 때 계정과 수신 주소에서 변환한 구별 값은 최대 1시간, 전체 요청 횟수는 최대 24시간 사용합니다. 만료된 항목은 다음 제한 확인 때 지웁니다. 메일을 보낼 때마다 새 주소와 메일 내용을 아래 가입 메일과 같은 암호화된 경로로 Resend에 전달합니다. 처리 업체, 국가와 30일 보관 기간도 같습니다.
 
 ### 신고와 차단을 선택한 경우
 
