@@ -24,6 +24,10 @@ Use your sign-in email and TurnLetter password. You do not need inbox access or 
 
 Keep the window open to see the result. Verification and status checks each last up to five minutes. If you lose the window after submitting, email us to check the status before trying again. If you cannot use your password, ask for help by email. Never send a password or verification code.
 
+**Optional email copy.** After verifying your identity, enter another email you control. Enter the 8-digit code sent there, confirm what will be deleted, then submit your request. The code expires after three minutes or when identity verification expires, whichever comes first. Your sign-in email stays the same.
+
+A receipt confirms your request only. If we cannot confirm dispatch of the receipt, we stop before deleting the account. Keep this window open and check the status again if processing is pending. We request a final email once deletion is confirmed. Closing the window or letting the check expire may prevent that email. An email failure after deletion does not reverse deletion.
+
 ## Request deletion by email
 
 You can ask Decenco Solution to delete your account and its associated data even if you have uninstalled the app.
@@ -69,6 +73,10 @@ While you still belong to the household, you can open one of your own weight, sy
 가입 이메일 주소와 턴레터 비밀번호를 입력하세요. 메일함을 열거나 이용권을 구매할 필요는 없습니다. 본인 확인 뒤 가족 기록과 이용권에 미치는 영향을 읽고 **내 계정 삭제 요청**을 따로 눌러야 삭제가 진행됩니다.
 
 결과는 같은 창에서 확인하세요. 본인 확인과 결과 조회는 각각 최대 5분간 유효합니다. 요청 후 창을 닫았다면 다시 요청하기 전에 아래 이메일로 처리 상태를 문의하세요. 비밀번호를 잊었다면 다른 주소로도 문의할 수 있습니다. 비밀번호나 확인번호는 보내지 마세요.
+
+**다른 이메일로도 결과 받기 · 선택 사항.** 본인 확인 뒤 직접 열 수 있는 다른 이메일을 입력하면 8자리 확인번호가 도착합니다. 번호는 최대 3분 동안, 본인 확인 시간이 남아 있는 동안만 쓸 수 있습니다. 번호를 입력하고 삭제에 동의한 뒤 요청해야 합니다. 가입한 이메일 주소는 그대로 유지됩니다.
+
+접수 메일만으로는 삭제가 끝난 것이 아닙니다. 접수 안내 발송을 확인할 수 없으면 삭제를 중단합니다. 창을 열어 두고 처리 중이면 결과를 다시 확인하세요. 삭제가 확인되면 완료 안내 발송을 요청합니다. 창을 닫거나 시간이 지나면 완료 메일이 오지 않을 수 있습니다. 삭제 뒤 발송에 실패해도 삭제는 취소되지 않습니다.
 
 ### 앱 없이 이메일로 요청하기
 
