@@ -14,6 +14,8 @@ First published November 22, 2026. Revised November 24, 2026 to cover account em
 
 **Revision effective 2026-12-15 · Reports, blocks and consent records**
 
+**Corrected care logs · applies from Android version 1.0.0 (13)**
+
 TurnLetter is operated by Decenco Solution, a sole proprietorship owned by Moonhyung Ko. For a privacy question or a deletion request, contact [unisolm726@gmail.com](mailto:unisolm726@gmail.com).
 
 ## What we use and why
@@ -39,7 +41,7 @@ To apply blocks to your screen and future veterinary reports, we store the house
 
 **Payments.** Google Play handles checkout and payment details. RevenueCat, Inc. processes a separate customer identifier, purchase history, and technical information to check local prices, receipts, transfers and refunds, and to provide purchase statistics. Before a purchase account is linked, the price preview uses an identifier for that installation. If the transaction country is unavailable, RevenueCat may estimate the country from the last IP address for purchase statistics. It keeps the country and discards the IP address used for this estimate. TurnLetter does not use your precise location. We send no pet records, names or contact email to RevenueCat for these checks. Our US-hosted Neon database links the buyer to a random billing ID and a verified purchase reference. Other caregivers see only whether their family can use the app. [RevenueCat’s Google Play disclosures](https://www.revenuecat.com/docs/platform-resources/google-platform-resources/google-plays-data-safety)
 
-Current household members can see the shared pet records, who logged care and when. A person who leaves or is removed loses access to that household. The recipient of a PDF is the person or app you choose in your phone’s share menu. Your phone schedules reminders locally. Depending on your notification settings, a pet’s name or the name of a care task may appear on the lock screen.
+Current household members can see the shared pet records, who logged care and when. They can also correct a care log for up to seven days after its scheduled time. When someone does, we store that person’s account ID and display name, the time of the correction and the earlier status with the log, and the household can see who corrected it, when, and what it said before. A person who leaves or is removed loses access to that household. The recipient of a PDF is the person or app you choose in your phone’s share menu. Your phone schedules reminders locally. Depending on your notification settings, a pet’s name or the name of a care task may appear on the lock screen.
 
 - **Accounts and family records.** When you sign up, sign in or sync records, the app sends the relevant account and household data described above over an encrypted connection to Neon, LLC in the eastern United States. Neon hosts the database, authenticates users and makes records available to the right household. Its authentication service uses your email address to deliver verification and password-reset messages. The retention periods are set out below. If you prefer not to transfer your data, you can choose not to create an account or request deletion of an existing account. Signing in and sharing records require this transfer. [Neon privacy contact](mailto:privacy@databricks.com) · [Provider privacy notice](https://www.databricks.com/legal/privacynotice)
 - **Account emails.** Signup and password-reset emails sent through Resend come from `account@turnletter.sunburstvisual.com`. When you request one, Neon sends your email address and the message, including the verification code, over an encrypted connection to Plus Five Five, Inc., the US company that operates Resend. Resend sends these emails from Tokyo, Japan, and handles delivery failures. On the free plan it stores email content and delivery logs in the United States for 30 days. You can contact TurnLetter at the support address above about your data. [Resend’s sending regions](https://resend.com/docs/dashboard/domains/regions) · [Processing and retention](https://resend.com/security/gdpr) · [Privacy contact](https://resend.com/legal/privacy-policy)
@@ -54,7 +56,7 @@ Deleting the buyer’s account removes the purchase link from TurnLetter. We kee
 Account details are kept while the account is active. Shared pet records are kept for the household until removed or until the household is deleted. After we verify your password in the app or confirm your identity through support, we delete the items listed below from the active database and remove your sign-in account and sessions.
 
 - **Removed.** Your sign-in account, profile, membership, invitations you issued and your join-attempt history are deleted. If you accepted someone else’s invitation, we remove your account ID from it. Its used status and time stay so the code cannot be used again. We also delete your journal notes, extra-dose entries and comments on your symptom entries, including in households you previously left.
-- **Kept for the remaining family.** Scheduled care and medication times, the time a caregiver recorded care as given or skipped, weights, symptom values and sleeping breathing rates stay in the pet’s history. This lets the next caregiver check the last recorded scheduled dose and show the vet how the pet has been doing. These entries no longer contain a link to your account. Care checks show “Former member”. Someone familiar with the schedule might still recognize who made an entry.
+- **Kept for the remaining family.** Scheduled care and medication times, the time a caregiver recorded care as given or skipped, weights, symptom values and sleeping breathing rates stay in the pet’s history. This lets the next caregiver check the last recorded scheduled dose and show the vet how the pet has been doing. These entries no longer contain a link to your account. Care checks show “Former member”. If you corrected a log, we remove your name and account link from the correction and keep its time and the earlier status. Someone familiar with the schedule might still recognize who made an entry.
 - **Other household records.** Pet profiles, including the family’s optional breathing-rate threshold, schedules and the record that a report was created stay without a link to your account. Pet descriptions and care instructions are shared family writing. They stay with the household, including any names that family members typed into the text.
 - **If you owned the household,** the earliest remaining member becomes its owner. **If you were the last member,** the household and all its pet records are deleted from the active database.
 
@@ -75,6 +77,8 @@ If we change how we handle personal information, we will post the changes and wh
 2026년 11월 22일 처음 게시했고, 11월 24일 가입·비밀번호 재설정 메일의 발송 방식과 유료 가족 이용권 도입 시 구매 정보의 처리 방법을 담아 개정했습니다. 2026년 11월 29일에는 턴레터를 운영하는 사업자 이름을 밝혔습니다. 2026년 12월 13일에는 결제 서비스가 접속 IP 주소로 국가를 추정할 수 있다는 설명을 추가했습니다. 안드로이드 비공개 테스트와 정식 출시 후 이용에 적용합니다.
 
 **2026년 12월 15일 개정·시행 · 신고·차단, 동의 기록의 이용과 보관 기간**
+
+**기록 바로잡기 안내 추가 · 안드로이드 1.0.0 (13)부터 적용**
 
 턴레터는 디센코솔루션(Decenco Solution, 대표 고문형)이 운영합니다. 개인정보 문의와 계정 삭제 요청은 [unisolm726@gmail.com](mailto:unisolm726@gmail.com)에서 받습니다.
 
@@ -101,7 +105,7 @@ If we change how we handle personal information, we will post the changes and wh
 
 **결제.** Google Play가 결제와 결제수단 정보를 처리합니다. 미국 업체 RevenueCat, Inc.는 별도 식별번호, 구매 내역과 기기·스토어 정보를 이용해 가격·구매·복원·이전·환불을 확인하고 구매 통계를 냅니다. 구매 계정을 연결하기 전에 가격을 조회할 때는 설치별 번호를 씁니다. 거래 국가를 확인할 수 없으면 RevenueCat은 마지막 접속 IP 주소로 국가를 추정하여 구매 통계에 쓸 수 있습니다. 이때 국가 정보는 남지만 국가 판정에 쓴 IP 주소는 폐기됩니다. 턴레터는 휴대폰의 정밀 위치를 사용하지 않습니다. 결제 확인에 보호자의 이름·이메일이나 반려동물 기록을 보내지 않습니다. 미국에 있는 Neon에는 구매 계정과 임의의 결제 번호, 확인된 거래의 연결을 보관합니다. 가족 구성원에게는 가족 이용 가능 여부만 표시합니다. [RevenueCat의 구글 플레이 수집 항목](https://www.revenuecat.com/docs/platform-resources/google-platform-resources/google-plays-data-safety)
 
-현재 같은 가족인 사람들은 반려동물 기록과 누가 언제 돌봄을 기록했는지 볼 수 있습니다. 가족에서 나가거나 제외되면 그 가족 기록에 접근할 수 없습니다. PDF를 공유하면 휴대폰 공유 메뉴에서 직접 선택한 사람이나 앱이 파일을 받습니다. 돌봄 알림은 휴대폰에서 예약합니다. 알림 설정에 따라 잠금 화면에 반려동물 이름이나 돌봄 일정 이름이 보일 수 있습니다.
+현재 같은 가족인 사람들은 반려동물 기록과 누가 언제 돌봄을 기록했는지 볼 수 있습니다. 예정 시각이 지난 뒤 7일까지는 가족 누구나 돌봄 기록을 바로잡을 수 있습니다. 기록을 바로잡으면 바로잡은 사람의 회원 번호와 표시 이름, 바로잡은 시각, 바꾸기 전 상태를 그 기록과 함께 저장합니다. 가족은 누가 언제 바로잡았고 바꾸기 전에는 어떤 상태였는지 볼 수 있습니다. 가족에서 나가거나 제외되면 그 가족 기록에 접근할 수 없습니다. PDF를 공유하면 휴대폰 공유 메뉴에서 직접 선택한 사람이나 앱이 파일을 받습니다. 돌봄 알림은 휴대폰에서 예약합니다. 알림 설정에 따라 잠금 화면에 반려동물 이름이나 돌봄 일정 이름이 보일 수 있습니다.
 
 - **계정과 가족 기록.** 가입·로그인하거나 기록을 주고받을 때 위에 적은 정보 중 필요한 항목을 암호화해 미국 동부에 있는 Neon, LLC의 서버로 보냅니다. Neon은 계정과 기록을 보관하고, 로그인한 사람이 소속 가족의 기록을 보도록 처리합니다. 가입 확인이나 비밀번호 재설정 때는 Neon의 인증 기능이 가입 이메일을 사용합니다. 보관 기간은 아래에 안내합니다. 국외 이전을 원하지 않으면 가입하지 않거나 기존 계정의 삭제를 요청할 수 있습니다. 로그인과 가족 간 기록 공유에는 이 전송이 필요합니다. [Neon 개인정보 문의처](mailto:privacy@databricks.com) · [업체 개인정보 안내](https://www.databricks.com/legal/privacynotice)
 - **가입·비밀번호 재설정 메일.** Resend를 통해 보내는 메일의 발신 주소는 `account@turnletter.sunburstvisual.com`입니다. 보호자가 메일을 요청할 때마다 Neon은 받을 이메일 주소와 인증 코드가 담긴 메일 내용을 암호화된 연결로 미국 업체인 Plus Five Five, Inc.에 전달합니다. 이 업체가 운영하는 Resend는 일본 도쿄에서 메일을 발송하고 전송 실패를 처리합니다. 무료 요금제에서 메일 내용과 전송 기록은 미국에 30일간 보관됩니다. 내 정보에 관한 문의는 위의 턴레터 지원 이메일로 보내 주세요. [Resend 발송 지역](https://resend.com/docs/dashboard/domains/regions) · [처리 국가·보관 기간](https://resend.com/security/gdpr) · [개인정보 문의처](https://resend.com/legal/privacy-policy)
@@ -116,7 +120,7 @@ If we change how we handle personal information, we will post the changes and wh
 계정 정보는 계정을 사용하는 동안 보관합니다. 반려동물의 공유 기록은 해당 기록이나 가족 공간을 삭제할 때까지 보관합니다. 앱에서 비밀번호를 확인하거나 문의를 통해 본인 확인을 마치면, 아래 삭제 대상은 사용 중인 데이터베이스에서 지우고 로그인 계정과 세션도 삭제합니다.
 
 - **지워지는 정보.** 로그인 계정, 프로필, 가족 소속, 본인이 발급한 초대와 본인의 합류 시도 내역을 지웁니다. 다른 사람이 보낸 초대를 수락했다면 그 초대에서 내 회원 번호도 지웁니다. 이미 쓴 코드를 다시 쓸 수 없도록 사용 여부와 시각은 남깁니다. 본인의 일지 메모, 추가 투약 기록, 증상 기록에 직접 쓴 메모도 지웁니다. 예전에 속했던 가족에 쓴 기록에도 같은 규칙을 적용합니다.
-- **남은 가족이 보는 정보.** 예정된 돌봄·투약의 시각, 실제로 했거나 건너뛰었다고 기록한 시각과 상태, 체중·증상 수치와 수면 호흡수는 반려동물 이력에 남습니다. 다음 보호자가 일정에 따라 마지막으로 약을 준 기록을 확인하고 병원에서 그동안의 변화를 보여줄 수 있도록 하기 위해서입니다. 이 기록은 더 이상 탈퇴한 계정과 연결되지 않습니다. 돌봄 체크에는 개인 이름 대신 탈퇴한 구성원이 남긴 기록임을 표시합니다. 당시 일정을 아는 가족은 누가 기록했는지 짐작할 수 있습니다.
+- **남은 가족이 보는 정보.** 예정된 돌봄·투약의 시각, 실제로 했거나 건너뛰었다고 기록한 시각과 상태, 체중·증상 수치와 수면 호흡수는 반려동물 이력에 남습니다. 다음 보호자가 일정에 따라 마지막으로 약을 준 기록을 확인하고 병원에서 그동안의 변화를 보여줄 수 있도록 하기 위해서입니다. 이 기록은 더 이상 탈퇴한 계정과 연결되지 않습니다. 돌봄 체크에는 개인 이름 대신 탈퇴한 구성원이 남긴 기록임을 표시합니다. 내가 바로잡은 기록에서도 이름과 계정 연결을 지우고, 바로잡은 시각과 바꾸기 전 상태만 남깁니다. 당시 일정을 아는 가족은 누가 기록했는지 짐작할 수 있습니다.
 - **그 밖의 가족 자료.** 선택 입력한 호흡수 기준을 포함한 반려동물 프로필, 일정, 리포트 생성 내역에서도 탈퇴한 계정과의 연결을 끊습니다. 반려동물 소개와 일정 설명은 가족이 함께 쓰는 글이라 가족에게 남습니다. 글 안에 직접 적은 사람 이름도 그대로 남을 수 있습니다.
 - **가족 대표가 탈퇴하면** 남은 사람 중 가장 먼저 합류한 사람이 대표가 됩니다. **마지막 한 명이 탈퇴하면** 현재 사용 중인 데이터베이스에서 가족 공간과 그 안의 반려동물 기록을 모두 지웁니다.
 

@@ -22,7 +22,7 @@ TurnLetter is a caregiver log and does not give medical or dosage advice. Follow
 
 Families caring for a pet with a chronic condition, including heart disease, can record sleeping breathing rates. Count one rise and fall of the chest as one breath. You can also enter a rate measured separately. If you enter a threshold from your veterinarian, the app shows a reminder to consult them only for a reading above that value. Your veterinarian interprets the readings and sets the treatment plan.
 
-The Today screen shows the most recent dose your family has logged and your phone has received. If you tap a dose that someone already logged, you can see who recorded it and when. Choose the extra-dose option only if another dose was actually given. Reminders depend on the phone’s permissions and settings. Vet reports summarize what caregivers have entered for the selected period. Review the dates and entries before sharing a report.
+The Today screen shows the most recent dose your family has logged and your phone has received. If you tap a dose that someone already logged, you can see who recorded it and when. Choose the extra-dose option only if another dose was actually given. Anyone in the household can correct the status or time of a care log for up to seven days after its scheduled time. Correct a log only to match what really happened. The household can see who corrected it and what it said before. Reminders depend on the phone’s permissions and settings. Vet reports summarize what caregivers have entered for the selected period. Review the dates and entries before sharing a report.
 
 ## Family pass
 
@@ -64,7 +64,7 @@ Features or these terms may change. We will post revised terms on this page. For
 
 심장병 등 만성질환 반려동물을 돌보는 가족은 잠든 동안의 호흡수를 기록할 수 있습니다. 가슴이 한 번 올라왔다 내려가면 한 번으로 세세요. 따로 센 값도 입력할 수 있습니다. 수의사에게 받은 기준을 직접 입력하면 그 값을 넘은 기록에만 상담 안내가 표시됩니다. 측정값 해석과 치료 계획은 담당 수의사와 상의하세요.
 
-오늘 화면에는 휴대폰이 받아온 가족 기록 중 가장 최근에 준 약이 표시됩니다. 누군가 이미 완료한 투약을 누르면 먼저 기록한 사람과 시각을 확인할 수 있습니다. 실제로 한 번 더 투약한 경우에만 추가 투약으로 기록해 주세요. 알림은 휴대폰 권한과 설정에 따라 달라집니다. 병원용 리포트에는 선택한 기간에 보호자가 입력한 내용이 담깁니다. 공유 전 날짜와 기록을 확인해 주세요.
+오늘 화면에는 휴대폰이 받아온 가족 기록 중 가장 최근에 준 약이 표시됩니다. 누군가 이미 완료한 투약을 누르면 먼저 기록한 사람과 시각을 확인할 수 있습니다. 실제로 한 번 더 투약한 경우에만 추가 투약으로 기록해 주세요. 예정 시각이 지난 뒤 7일까지는 가족 누구나 돌봄 기록의 상태와 시각을 바로잡을 수 있습니다. 실제로 있었던 일에 맞게만 바로잡아 주세요. 누가 바로잡았고 바꾸기 전에는 어떤 상태였는지 가족이 볼 수 있습니다. 알림은 휴대폰 권한과 설정에 따라 달라집니다. 병원용 리포트에는 선택한 기간에 보호자가 입력한 내용이 담깁니다. 공유 전 날짜와 기록을 확인해 주세요.
 
 ### 가족 이용권
 
