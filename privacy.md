@@ -20,6 +20,8 @@ First published November 22, 2026. Revised November 24, 2026 to cover account em
 
 **Revised December 25, 2026 · Schedule changes added to family alerts · applies from Android version 1.0.0 (19)**
 
+**Revised December 26, 2026 · Backup copies and how long they are kept**
+
 TurnLetter is operated by Decenco Solution, a sole proprietorship owned by Moonhyung Ko. For a privacy question or a deletion request, contact [unisolm726@gmail.com](mailto:unisolm726@gmail.com).
 
 ## What we use and why
@@ -65,7 +67,7 @@ Account details are kept while the account is active. Shared pet records are kep
 - **Other household records.** Pet profiles, including the family’s optional breathing-rate threshold, schedules and the record that a report was created stay without a link to your account. Pet descriptions and care instructions are shared family writing. They stay with the household, including any names that family members typed into the text.
 - **If you owned the household,** the earliest remaining member becomes its owner. **If you were the last member,** the household and all its pet records are deleted from the active database.
 
-After a deletion, the database’s instant-restore history can contain the earlier state for up to **6 hours** under the current setting. PDFs already saved or sent remain with their recipients, and record files you downloaded stay on your phone until you delete them. We delete support correspondence when we have finished handling the request, except where retention is required by law. [Neon recovery history](https://neon.com/docs/postgres/backup-restore/history-window)
+After an account or record is deleted, its earlier state can remain for a limited time in two places: up to **6 hours** in the database’s instant-restore history under the current setting, and up to **7 days** in a backup copy we keep with Neon so records can be recovered after an accident. We use the backup only for recovery, and each copy is set to be deleted automatically within 7 days of being made. PDFs already saved or sent remain with their recipients, and record files you downloaded stay on your phone until you delete them. We delete support correspondence when we have finished handling the request, except where retention is required by law. [Neon recovery history](https://neon.com/docs/postgres/backup-restore/history-window)
 
 ## Your choices and privacy requests
 
@@ -88,6 +90,8 @@ If we change how we handle personal information, we will post the changes and wh
 **2026년 12월 25일 개정 · 가족 알림, 기록 내려받기, 문의 메일 안내 추가 · 안드로이드 1.0.0 (18)부터 적용**
 
 **2026년 12월 25일 개정 · 가족 알림에 일정 변경 안내 추가 · 안드로이드 1.0.0 (19)부터 적용**
+
+**2026년 12월 26일 개정·시행 · 백업본과 보관 기간 추가**
 
 턴레터는 디센코솔루션(Decenco Solution, 대표 고문형)이 운영합니다. 개인정보 문의와 계정 삭제 요청은 [unisolm726@gmail.com](mailto:unisolm726@gmail.com)에서 받습니다.
 
@@ -134,7 +138,7 @@ If we change how we handle personal information, we will post the changes and wh
 - **그 밖의 가족 자료.** 선택 입력한 호흡수 기준을 포함한 반려동물 프로필, 일정, 리포트 생성 내역에서도 탈퇴한 계정과의 연결을 끊습니다. 반려동물 소개와 일정 설명은 가족이 함께 쓰는 글이라 가족에게 남습니다. 글 안에 직접 적은 사람 이름도 그대로 남을 수 있습니다.
 - **가족 대표가 탈퇴하면** 남은 사람 중 가장 먼저 합류한 사람이 대표가 됩니다. **마지막 한 명이 탈퇴하면** 현재 사용 중인 데이터베이스에서 가족 공간과 그 안의 반려동물 기록을 모두 지웁니다.
 
-삭제한 뒤에도 데이터베이스를 이전 시점으로 되돌릴 수 있는 기록에는 현재 설정상 **최대 6시간** 동안 삭제 전 정보가 남을 수 있습니다. 이미 저장하거나 보낸 PDF는 받은 사람이 보관합니다. 내려받은 기록 파일은 휴대폰에 남으니 필요 없으면 직접 지워 주세요. 문의 메일은 요청 처리를 마치면 삭제합니다. 법령에 따라 보관할 의무가 있는 경우에는 해당 기간만 보관합니다. [Neon 복구 기록 안내](https://neon.com/docs/postgres/backup-restore/history-window)
+계정이나 기록을 삭제한 뒤에도 삭제 전 정보가 얼마 동안 남을 수 있습니다. 데이터베이스를 이전 시점으로 되돌릴 수 있는 기록에는 현재 설정상 **최대 6시간**, 사고가 났을 때 기록을 되살리려고 Neon에 따로 두는 백업본에는 **최대 7일** 남습니다. 백업본은 복구에만 쓰며, 만든 날부터 7일 안에 자동으로 지워지게 해 둡니다. 이미 저장하거나 보낸 PDF는 받은 사람이 보관합니다. 내려받은 기록 파일은 휴대폰에 남으니 필요 없으면 직접 지워 주세요. 문의 메일은 요청 처리를 마치면 삭제합니다. 법령에 따라 보관할 의무가 있는 경우에는 해당 기간만 보관합니다. [Neon 복구 기록 안내](https://neon.com/docs/postgres/backup-restore/history-window)
 
 ### 내 정보를 확인하거나 바꾸려면
 

@@ -16,6 +16,8 @@ First published November 22, 2026. Revised and effective November 29, 2026. You 
 
 **December 20, 2026 · Web deletion added**
 
+**Revised December 26, 2026 · Backup copies and how long they are kept**
+
 ## Delete without the app
 
 **[Verify your identity and request deletion](https://turnletter-account.pages.dev/#en)**
@@ -52,7 +54,7 @@ Deleting the buyer’s account ends access under that buyer. Remaining family me
 - **Other shared information.** Pet profiles, including any breathing-rate threshold the family entered, schedules and the record that a report was created stay without a link to your account. Pet descriptions and care instructions are shared family writing. They stay with the household, including any names the family typed into the text.
 - **Household ownership.** If you are the owner, the earliest remaining member becomes the owner. If you are the last member, we delete the household and all of its pet data from the active database.
 
-While you still belong to the household, you can open one of your own weight, symptom or sleeping breathing entries in **Records** and delete it before closing your account. Shared records last until removed or the household is deleted. Under the current setting, the database’s instant-restore history can contain the state before deletion for up to **6 hours**. Copies of PDFs that you or others have saved or shared stay with their recipients. If a shared description still identifies you, tell us which text you would like removed. Contact [unisolm726@gmail.com](mailto:unisolm726@gmail.com). [Privacy policy](../privacy/)
+While you still belong to the household, you can open one of your own weight, symptom or sleeping breathing entries in **Records** and delete it before closing your account. Shared records last until removed or the household is deleted. After an account or record is deleted, its earlier state can remain for a limited time in two places: up to **6 hours** in the database’s instant-restore history under the current setting, and up to **7 days** in a backup copy we keep with Neon so records can be recovered after an accident. We use the backup only for recovery, and each copy is set to be deleted automatically within 7 days of being made. Copies of PDFs that you or others have saved or shared stay with their recipients. If a shared description still identifies you, tell us which text you would like removed. Contact [unisolm726@gmail.com](mailto:unisolm726@gmail.com). [Privacy policy](../privacy/)
 
 <a id="ko"></a>
 
@@ -65,6 +67,8 @@ While you still belong to the household, you can open one of your own weight, sy
 **2026년 12월 15일 개정·시행 · 탈퇴 시 신고·차단과 동의 기록의 삭제 범위**
 
 **2026년 12월 20일 · 웹에서 직접 삭제하는 방법 추가**
+
+**2026년 12월 26일 개정·시행 · 백업본과 보관 기간 추가**
 
 ### 앱 없이 직접 삭제하기
 
@@ -102,4 +106,4 @@ While you still belong to the household, you can open one of your own weight, sy
 - **그 밖의 공유 정보.** 가족이 입력한 호흡수 기준을 포함한 반려동물 프로필, 일정, 리포트 생성 내역에서도 탈퇴한 계정과의 연결을 끊습니다. 반려동물 소개와 일정 설명은 가족이 함께 쓰는 글이라 가족에게 남습니다. 글 안에 직접 적은 사람 이름도 그대로 남을 수 있습니다.
 - **가족 대표와 마지막 구성원.** 대표가 탈퇴하면 남은 사람 중 가장 먼저 합류한 사람이 대표가 됩니다. 마지막 한 명이 탈퇴하면 현재 사용 중인 데이터베이스에서 가족 공간과 그 안의 반려동물 데이터를 모두 지웁니다.
 
-가족에 속해 있을 때는 탈퇴하기 전에 **기록** 탭에서 내가 입력한 체중·증상·수면 호흡수 기록을 열어 개별적으로 지울 수 있습니다. 가족에게 남은 기록은 해당 기록이나 가족 공간을 삭제할 때까지 보관합니다. 데이터베이스를 이전 시점으로 되돌릴 수 있는 기록에는 현재 설정상 **최대 6시간** 동안 삭제 전 정보가 남을 수 있습니다. 이미 저장하거나 공유한 PDF는 받은 사람이 보관합니다. 가족이 함께 쓴 소개 글에 내 이름이 남았다면 지우고 싶은 부분을 알려 주세요. [문의 이메일](mailto:unisolm726@gmail.com) · [개인정보처리방침](../privacy/#ko)
+가족에 속해 있을 때는 탈퇴하기 전에 **기록** 탭에서 내가 입력한 체중·증상·수면 호흡수 기록을 열어 개별적으로 지울 수 있습니다. 가족에게 남은 기록은 해당 기록이나 가족 공간을 삭제할 때까지 보관합니다. 계정이나 기록을 삭제한 뒤에도 삭제 전 정보가 얼마 동안 남을 수 있습니다. 데이터베이스를 이전 시점으로 되돌릴 수 있는 기록에는 현재 설정상 **최대 6시간**, 사고가 났을 때 기록을 되살리려고 Neon에 따로 두는 백업본에는 **최대 7일** 남습니다. 백업본은 복구에만 쓰며, 만든 날부터 7일 안에 자동으로 지워지게 해 둡니다. 이미 저장하거나 공유한 PDF는 받은 사람이 보관합니다. 가족이 함께 쓴 소개 글에 내 이름이 남았다면 지우고 싶은 부분을 알려 주세요. [문의 이메일](mailto:unisolm726@gmail.com) · [개인정보처리방침](../privacy/#ko)
